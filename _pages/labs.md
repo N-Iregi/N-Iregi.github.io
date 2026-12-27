@@ -95,11 +95,18 @@ Enterprise routing, switching, VPNs, protocol fundamentals, and traffic inspecti
 Windows and Linux administration and security-relevant internals.
 
 ### Windows Internals
+- **[Exploring Windows Internals: A Guide for Security Engineering ↗](https://m0ng00s3-blog.hashnode.dev/exploring-windows-internals-a-guide-for-security-engineering)** *(Hashnode)*
+  — Deep-dive guide bridging low-level C/C++ programming and reverse engineering with Windows internals for security engineering.
 - **[TryHackMe: Windows Fundamentals 2](/labs/thm-windows-fundamentals-2/)**
   — MSConfig, UAC, Computer Management, System Information, Resource Monitor, command-line tools, and the Windows Registry. Covers the security relevance of each — scheduled task persistence, registry Run keys, WMI abuse, and UAC bypass surface.
 
 ### Linux Internals
-*(Coming soon)*
+- **[Inside an ELF File: How Linux Executables Are Built and How to Read Them ↗](https://m0ng00s3-blog.hashnode.dev/inside-an-elf-file-how-linux-executables-are-built-and-how-to-read-them)** *(Hashnode)*
+  — Walkthrough of the ELF binary format: how the Linux kernel loads executables into memory, sections vs. segments, permissions, and how to inspect ELF binaries.
+
+### OS Fundamentals
+- **[Finding out what Operating Systems are and do ↗](https://m0ng00s3-blog.hashnode.dev/finding-out-what-operating-systems-are-and-do)** *(Hashnode)*
+  — Foundational overview of how operating systems work and why OS internals matter for malware analysis.
 
 ---
 
@@ -108,6 +115,8 @@ Binary analysis, crackme challenges, and low-level exploitation work.
 
 - **[Solving a Simple Crackme — C Keygen & objdump Analysis ↗](https://m0ng00s3-blog.hashnode.dev/solving-a-simple-crackme)**
   — Reverse engineer `101-crackme` using `objdump` to understand the password validation logic, then write a C program to generate valid passwords. Covers x86-64 assembly analysis, control flow, and keygen development.
+- **[Inside an ELF File: How Linux Executables Are Built and How to Read Them ↗](https://m0ng00s3-blog.hashnode.dev/inside-an-elf-file-how-linux-executables-are-built-and-how-to-read-them)** *(Hashnode)*
+  — Walkthrough of the ELF binary format: how the Linux kernel loads executables into memory, sections vs. segments, permissions, and how to inspect ELF binaries.
 
 ---
 

@@ -88,7 +88,7 @@ Hands-on labs covering Windows and Linux internals from both an administrative a
 - **[TryHackMe: Windows Fundamentals 2](/labs/thm-windows-fundamentals-2/)**
   — MSConfig, UAC, Computer Management, System Information, Resource Monitor, command-line tools, and the Windows Registry. Covers the security relevance of each — scheduled task persistence, registry Run keys, WMI abuse, and UAC bypass surface.
 
-- **[TryHackMe: Carnage — Malware PCAP & Cobalt Strike C2 Analysis (PDF)](/assets/pdfs/TryHackMe%20-%20Carnage.pdf)**
+- **[TryHackMe: Carnage — Malware PCAP & Cobalt Strike C2 Analysis (PDF)](/assets/reports/TryHackMe%20-%20Carnage.pdf)**
   — Full incident response report analyzing `carnage.pcap` in Wireshark with VirusTotal enrichment. Covers initial malicious archive delivery (`documents.zip` / `chart-1530076591.xls`), TLS/SNI inspection and certificate checks, Cobalt Strike C2 beaconing with spoofed `ocsp.verisign.com` Host headers, post-infection `api.ipify.org` IP reconnaissance, outbound SMTP malspam (1,439 packets), IOC tables, containment steps, and SIEM/IDS detection logic.
 
 ### Linux Internals

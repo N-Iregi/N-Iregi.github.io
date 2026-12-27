@@ -15,8 +15,8 @@ Low-Level Analysis. Labs marked **↗** open on Hashnode.
 ## 🛡️ SOC, Incident Response & Threat Analysis
 Packet analysis, malware C2 investigation, SIEM/monitoring, and detection engineering.
 
-- **[TryHackMe: Carnage — Malware PCAP & Cobalt Strike C2 Analysis (PDF)](/assets/reports/TryHackMe%20-%20Carnage.pdf)**
-  — Full incident response report analyzing `carnage.pcap` in Wireshark with VirusTotal enrichment. Covers initial malicious archive delivery (`documents.zip` / `chart-1530076591.xls`), TLS/SNI inspection and certificate checks, Cobalt Strike C2 beaconing with spoofed `ocsp.verisign.com` Host headers, post-infection `api.ipify.org` IP reconnaissance, outbound SMTP malspam (1,439 packets), IOC tables, containment steps, and SIEM/IDS detection logic.
+- **[TryHackMe: Carnage — Malware PCAP & Cobalt Strike C2 Analysis](/labs/thm-carnage/)**
+  — Full incident response report analyzing `carnage.pcap` in Wireshark with VirusTotal enrichment. Covers initial malicious archive delivery (`documents.zip` / `chart-1530076591.xls`), TLS/SNI inspection, Cobalt Strike C2 beaconing with spoofed `ocsp.verisign.com` Host headers, post-infection `api.ipify.org` IP reconnaissance, outbound SMTP malspam (1,439 packets), IOC tables, containment steps, and SIEM/IDS detection logic.
 - **[HTB Academy: Introduction to Network Traffic Analysis](/labs/network-htb-intro-to-nta/)**
   — tcpdump and Wireshark across five lab scenarios: traffic baselining, packet filtering, file extraction from HTTP, live incident analysis (Netcat shell detection), and RDP decryption using a recovered RSA key. Includes full incident analysis workflow and module completion certificate.
 - **[Azure Monitor, Microsoft Defender for Cloud, JIT Access & Microsoft Sentinel](/labs/azure-monitor-defender-jit-sentinel/)**
